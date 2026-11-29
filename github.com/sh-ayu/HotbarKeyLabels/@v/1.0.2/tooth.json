@@ -1,0 +1,22 @@
+{
+  "format_version": 3,
+  "format_uuid": "289f771f-2c9a-4d73-9f3f-8492495a924d",
+  "tooth": "github.com/sh-ayu/HotbarKeyLabels",
+  "version": "1.0.2",
+  "info": {
+    "name": "HotbarKeyLabels",
+    "description": "Client-side LeviLamina mod that shows the bound key on each hotbar slot of the Minecraft Bedrock HUD.",
+    "tags": [
+      "platform:levilamina",
+      "type:mod"
+    ]
+  },
+  "variants": [
+    {
+      "label": "client",
+      "dependencies": {
+        "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+      }
+    }
+  ]
+}

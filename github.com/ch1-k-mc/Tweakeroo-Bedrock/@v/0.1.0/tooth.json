@@ -1,0 +1,26 @@
+{
+  "format_version": 3,
+  "format_uuid": "289f771f-2c9a-4d73-9f3f-8492495a924d",
+  "tooth": "github.com/ch1-k-mc/Tweakeroo-Bedrock",
+  "version": "0.1.0",
+  "info": {
+    "name": "Tweakeroo for Bedrock",
+    "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Tweakeroo: flexible and fast block placement, placement restrictions, free camera, zoom, hand restock and many other client-side tweaks.",
+    "tags": [
+      "platform:levilamina",
+      "type:mod",
+      "client",
+      "utility",
+      "building"
+    ],
+    "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/Tweakeroo-Bedrock/main/docs/images/icon.png"
+  },
+  "variants": [
+    {
+      "label": "client",
+      "dependencies": {
+        "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+      }
+    }
+  ]
+}
