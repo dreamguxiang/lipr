@@ -1,0 +1,22 @@
+{
+  "format_version": 3,
+  "format_uuid": "289f771f-2c9a-4d73-9f3f-8492495a924d",
+  "tooth": "github.com/sh-ayu/HitDisplay",
+  "version": "1.0.0",
+  "info": {
+    "name": "HitDisplay",
+    "description": "Faithful Bedrock port of the HitDisplay hit marker: damage in hearts below the crosshair for melee and your own arrows, with the original nine animations.",
+    "tags": [
+      "platform:levilamina",
+      "type:mod"
+    ]
+  },
+  "variants": [
+    {
+      "label": "client",
+      "dependencies": {
+        "github.com/LiteLDev/LeviLamina#client": "26.60.10"
+      }
+    }
+  ]
+}
