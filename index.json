@@ -14,8 +14,8 @@
         ],
         "avatar_url": ""
       },
-      "stars": 117,
-      "updated_at": "2026-11-10T08:14:29Z",
+      "stars": 116,
+      "updated_at": "2026-12-02T12:31:28Z",
       "versions": {
         "3.9.1": [
           {
@@ -70,8 +70,8 @@
         ],
         "avatar_url": "https://raw.githubusercontent.com/wo55555/Playback/main/assets/pack_icon.png"
       },
-      "stars": 62,
-      "updated_at": "2026-11-30T05:12:15Z",
+      "stars": 64,
+      "updated_at": "2026-12-03T05:21:40Z",
       "versions": {
         "0.1.0-alpha.1": [
           {
@@ -436,7 +436,9 @@
           "server",
           "client",
           "platform:levilamina",
-          "type:mod"
+          "type:mod",
+          "economy",
+          "management"
         ],
         "avatar_url": ""
       },
@@ -698,44 +700,21 @@
         ]
       }
     },
-    "github.com/Redstone-Circuit-Communication/Pier": {
+    "github.com/PuceLi/NoteBot": {
       "info": {
-        "name": "Pier",
-        "description": "Loads LeviLamina mods written in other languages through one C ABI (manifest type: pier).",
+        "name": "NoteBot",
+        "description": "A client-side feature that automatically plays songs by tuning and hitting nearby Note Blocks based on loaded NBS (Note Block Studio) files",
         "tags": [
           "platform:levilamina",
           "type:mod",
-          "type:loader"
-        ]
+          "utility"
+        ],
+        "avatar_url": ""
       },
-      "stars": 7,
-      "updated_at": "2026-11-18T02:17:59Z",
+      "stars": 6,
+      "updated_at": "2026-11-27T15:10:59Z",
       "versions": {
-        "26.40.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
-            }
-          }
-        ],
-        "26.40.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
-            }
-          }
-        ],
-        "26.40.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
-            }
-          }
-        ],
-        "26.51.1": [
+        "1.0.0": [
           {
             "label": "client",
             "dependencies": {
@@ -743,7 +722,7 @@
             }
           }
         ],
-        "26.51.2": [
+        "1.0.1": [
           {
             "label": "client",
             "dependencies": {
@@ -751,7 +730,7 @@
             }
           }
         ],
-        "26.51.3": [
+        "1.0.2": [
           {
             "label": "client",
             "dependencies": {
@@ -759,11 +738,43 @@
             }
           }
         ],
-        "26.51.4": [
+        "1.1.0": [
           {
             "label": "client",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
         ]
@@ -879,84 +890,14 @@
         ]
       }
     },
-    "github.com/PuceLi/NoteBot": {
-      "info": {
-        "name": "NoteBot",
-        "description": "A client-side feature that automatically plays songs by tuning and hitting nearby Note Blocks based on loaded NBS (Note Block Studio) files",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": ""
-      },
-      "stars": 6,
-      "updated_at": "2026-11-27T15:10:59Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "1.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/qing85566/ChiyanMap": {
       "info": {
         "name": "ChiyanMap",
         "description": "A map mod for Minecraft Bedrock Edition",
         "tags": [
           "platform:levilamina",
-          "type:mod"
+          "type:mod",
+          "utility"
         ],
         "avatar_url": "https://avatars.githubusercontent.com/u/41941729"
       },
@@ -1282,6 +1223,14 @@
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
+        ],
+        "0.5.13-mc26.60": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
         ]
       }
     },
@@ -1291,7 +1240,8 @@
         "description": "A mod that adds a rank (privilege) system to the game.",
         "tags": [
           "platform:levilamina",
-          "type:mod"
+          "type:mod",
+          "management"
         ]
       },
       "stars": 14,
@@ -1597,39 +1547,6 @@
       "updated_at": "2026-10-25T03:31:43Z",
       "versions": {
         "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.6"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/theaddonn/Do-A-Barrel-Roll-Bedrock": {
-      "info": {
-        "name": "Do a Barrel Roll",
-        "description": "Full pitch, yaw and roll elytra flight for Minecraft Bedrock, ported from the Do a Barrel Roll Java mod.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "platform:client",
-          "platform:server"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/theaddonn/Do-A-Barrel-Roll-Bedrock/refs/heads/main/resources/pack_icon.png"
-      },
-      "stars": 4,
-      "updated_at": "2026-11-18T06:48:01Z",
-      "versions": {
-        "0.1.0-mc26.51": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.6"
-            }
-          }
-        ],
-        "0.2.0-mc26.51": [
           {
             "label": "client",
             "dependencies": {
@@ -2573,6 +2490,81 @@
         ]
       }
     },
+    "github.com/LordBombardir/MyCompanion": {
+      "info": {
+        "name": "MyCompanion",
+        "description": "A mod that introduces Java-style item components to Bedrock Edition",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 1,
+      "updated_at": "2026-12-02T04:09:01Z",
+      "versions": {
+        "26.51.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/PuceLi/PlayerIPregion": {
+      "info": {
+        "name": "PlayerIPregion",
+        "description": "通过本地数据库（xdb）获取玩家 IP 地址的地理位置和 ISP",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": ""
+      },
+      "stars": 0,
+      "updated_at": "2026-06-21T01:23:45Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/Dofes/DataDrivenTagRegistry": {
+      "info": {
+        "name": "Data Driven Tag Registry",
+        "description": "Data-driven tag registry for LeviLamina",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-03-20T17:14:22Z",
+      "versions": {
+        "0.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "1.8.*"
+            }
+          }
+        ]
+      }
+    },
     "github.com/Unny984/Zoomidy": {
       "info": {
         "name": "Zoomidy",
@@ -2693,59 +2685,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/PuceLi/PlayerIPregion": {
-      "info": {
-        "name": "PlayerIPregion",
-        "description": "通过本地数据库（xdb）获取玩家 IP 地址的地理位置和 ISP",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": ""
-      },
-      "stars": 0,
-      "updated_at": "2026-06-21T01:23:45Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/Dofes/DataDrivenTagRegistry": {
-      "info": {
-        "name": "Data Driven Tag Registry",
-        "description": "Data-driven tag registry for LeviLamina",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-03-20T17:14:22Z",
-      "versions": {
-        "0.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "1.8.*"
             }
           }
         ]
@@ -3303,6 +3242,44 @@
           }
         ],
         "0.4.0": [
+          {
+            "label": "client_mc26_10",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          },
+          {
+            "label": "client_mc26_20",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
+            }
+          },
+          {
+            "label": "client_mc26_30",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.32.*"
+            }
+          },
+          {
+            "label": "client_mc26_40",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
+            }
+          },
+          {
+            "label": "client_mc26_50",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          },
+          {
+            "label": "client_mc26_60",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "0.4.1": [
           {
             "label": "client_mc26_10",
             "dependencies": {
