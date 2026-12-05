@@ -384,6 +384,46 @@
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
+        ],
+        "0.4.3-mc26.10": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          }
+        ],
+        "0.4.3-mc26.20": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
+            }
+          }
+        ],
+        "0.4.3-mc26.40": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
+            }
+          }
+        ],
+        "0.4.3-mc26.50": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ],
+        "0.4.3-mc26.60": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.60.10 <26.61.0"
+            }
+          }
         ]
       }
     },
@@ -442,8 +482,8 @@
         ],
         "avatar_url": ""
       },
-      "stars": 14,
-      "updated_at": "2026-11-10T04:51:00Z",
+      "stars": 15,
+      "updated_at": "2026-12-05T00:29:09Z",
       "versions": {
         "1.17.0": [
           {
@@ -663,8 +703,8 @@
           "type:mod"
         ]
       },
-      "stars": 8,
-      "updated_at": "2026-11-10T13:41:09Z",
+      "stars": 9,
+      "updated_at": "2026-12-04T10:20:25Z",
       "versions": {
         "0.1.0-beta": [
           {
@@ -1488,6 +1528,30 @@
         ]
       }
     },
+    "github.com/CodeOfCraft/WorldDL": {
+      "info": {
+        "name": "WorldDL",
+        "description": "Save received Minecraft Bedrock client chunks as a local world",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "utility"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/CodeOfCraft/WorldDL/main/logo.png"
+      },
+      "stars": 3,
+      "updated_at": "2026-12-04T18:45:59Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.6"
+            }
+          }
+        ]
+      }
+    },
     "github.com/ch1-k-mc/BetterF3-Bedrock": {
       "info": {
         "name": "BetterF3",
@@ -1533,29 +1597,6 @@
         ]
       }
     },
-    "github.com/CodeOfCraft/WorldDL": {
-      "info": {
-        "name": "WorldDL",
-        "description": "Save received Minecraft Bedrock client chunks as a local world",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/CodeOfCraft/WorldDL/main/logo.png"
-      },
-      "stars": 3,
-      "updated_at": "2026-10-25T03:31:43Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.6"
-            }
-          }
-        ]
-      }
-    },
     "github.com/LordBombardir/LLStructureLoader": {
       "info": {
         "name": "StructureLoader",
@@ -1574,6 +1615,53 @@
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": ">=1.9.*",
               "github.com/LordBombardir/LLPlaceholderApi#client": ">=1.0.2"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/ShangguanXi/Advancements-ll-release": {
+      "info": {
+        "name": "Advancements",
+        "description": "Java Edition advancements for Minecraft Bedrock, as a native LeviLamina mod",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/ShangguanXi/Advancements-ll-release/HEAD/icon.jpg"
+      },
+      "stars": 3,
+      "updated_at": "2026-12-04T09:54:50Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.7"
+            }
+          }
+        ],
+        "0.2.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.51.7"
+            }
+          }
+        ],
+        "0.3.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0 <26.70.0"
+            }
+          }
+        ],
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0 <26.70.0"
             }
           }
         ]
@@ -2843,53 +2931,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/ShangguanXi/Advancements-ll-release": {
-      "info": {
-        "name": "Advancements",
-        "description": "Java Edition advancements for Minecraft Bedrock, as a native LeviLamina mod",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/ShangguanXi/Advancements-ll-release/HEAD/icon.jpg"
-      },
-      "stars": 3,
-      "updated_at": "2026-11-06T07:09:39Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.7"
-            }
-          }
-        ],
-        "0.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.51.7"
-            }
-          }
-        ],
-        "0.3.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0 <26.70.0"
-            }
-          }
-        ],
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0 <26.70.0"
             }
           }
         ]
