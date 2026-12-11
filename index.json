@@ -701,6 +701,14 @@
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
+        ],
+        "0.14.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
         ]
       }
     },
@@ -1764,6 +1772,34 @@
         ]
       }
     },
+    "github.com/spygamingog/Animated-Mojang-Android": {
+      "info": {
+        "name": "Animated Mojang (Android ARM64)",
+        "description": "by SpyGamingOG",
+        "tags": [
+          "platform:android-arm64",
+          "type:mod",
+          "platform:client"
+        ],
+        "avatar_url": "https://github.com/spygamingog.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-10-24T07:33:50Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {}
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {}
+          }
+        ]
+      }
+    },
     "github.com/LL-LSE-Lab/MelonRind": {
       "info": {
         "name": "MelonRind",
@@ -1878,6 +1914,53 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/Eragon327/NeuroDragon": {
+      "info": {
+        "name": "NeuroDragon",
+        "description": "Description of NeuroDragon",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "utility"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-11-11T18:35:47Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ],
+        "0.2.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ],
+        "0.3.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ],
+        "0.3.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
             }
           }
         ]
@@ -2389,36 +2472,6 @@
         ]
       }
     },
-    "github.com/Eragon327/NeuroDragon": {
-      "info": {
-        "name": "NeuroDragon",
-        "description": "Description of NeuroDragon",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-11-11T18:35:47Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/amatouhake/LaminaSort": {
       "info": {
         "name": "LaminaSort",
@@ -2666,6 +2719,131 @@
         ]
       }
     },
+    "github.com/Unny984/Zoomidy": {
+      "info": {
+        "name": "Zoomidy",
+        "description": "Zoomify-style smooth zoom for Minecraft Bedrock Edition",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 2,
+      "updated_at": "2026-09-25T06:35:09Z",
+      "versions": {
+        "0.3.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
+            }
+          }
+        ],
+        "0.5.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
+            }
+          },
+          {
+            "label": "client_26_10",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          },
+          {
+            "label": "client_26_51",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/HitDisplay": {
+      "info": {
+        "name": "HitDisplay",
+        "description": "Faithful Bedrock port of the HitDisplay hit marker: damage in hearts below the crosshair for melee and your own arrows, with the original nine animations.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-11-29T16:08:09Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.10"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/Sounds": {
+      "info": {
+        "name": "Sounds",
+        "description": "Adds subtle vanilla-sound feedback for hotbar changes, inventory, drops, chat, typing, and status effects in Minecraft Bedrock.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "client"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-11-28T14:18:13Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/jasmijasmi/VV-toggle": {
+      "info": {
+        "name": "Vibrant Toggle",
+        "description": "Press Y to toggle Vibrant Visuals with LeviLamina Client 26.60.0.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-11-03T15:45:20Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ],
+        "1.2.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ],
+        "1.2.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
     "github.com/LordBombardir/LLPlaceholderApi": {
       "info": {
         "name": "PlaceholderApi",
@@ -2819,131 +2997,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/Unny984/Zoomidy": {
-      "info": {
-        "name": "Zoomidy",
-        "description": "Zoomify-style smooth zoom for Minecraft Bedrock Edition",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 2,
-      "updated_at": "2026-09-25T06:35:09Z",
-      "versions": {
-        "0.3.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.5.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          },
-          {
-            "label": "client_26_10",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          },
-          {
-            "label": "client_26_51",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/HitDisplay": {
-      "info": {
-        "name": "HitDisplay",
-        "description": "Faithful Bedrock port of the HitDisplay hit marker: damage in hearts below the crosshair for melee and your own arrows, with the original nine animations.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-11-29T16:08:09Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.10"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/Sounds": {
-      "info": {
-        "name": "Sounds",
-        "description": "Adds subtle vanilla-sound feedback for hotbar changes, inventory, drops, chat, typing, and status effects in Minecraft Bedrock.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "client"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-11-28T14:18:13Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/jasmijasmi/VV-toggle": {
-      "info": {
-        "name": "Vibrant Toggle",
-        "description": "Press Y to toggle Vibrant Visuals with LeviLamina Client 26.60.0.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-11-03T15:45:20Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "1.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "1.2.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
         ]
