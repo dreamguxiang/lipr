@@ -1375,69 +1375,6 @@
         ]
       }
     },
-    "github.com/sh-ayu/JavaChat": {
-      "info": {
-        "name": "JavaChat",
-        "description": "Lightweight Java Edition style chat overlay and minimal input bar for Minecraft Bedrock.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaChat/main/assets/icon.png"
-      },
-      "stars": 3,
-      "updated_at": "2026-11-29T12:26:02Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.1.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/amatouhake/LaminaPeek": {
       "info": {
         "name": "LaminaPeek",
@@ -1589,6 +1526,78 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.60.7"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/JavaChat": {
+      "info": {
+        "name": "JavaChat",
+        "description": "Lightweight Java Edition style chat overlay and minimal input bar for Minecraft Bedrock.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "social"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaChat/main/assets/icon.png"
+      },
+      "stars": 3,
+      "updated_at": "2026-11-29T12:26:02Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.1.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
             }
           }
         ]
@@ -1848,6 +1857,37 @@
         ]
       }
     },
+    "github.com/sh-ayu/JavaUI": {
+      "info": {
+        "name": "JavaUI",
+        "description": "Java-style menus, world creation, HUD, player list and inventory controls for Minecraft Bedrock on Windows.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaUI/main/assets/icon.png"
+      },
+      "stars": 0,
+      "updated_at": "2026-12-12T04:25:43Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
     "github.com/LL-LSE-Lab/MelonRind": {
       "info": {
         "name": "MelonRind",
@@ -1882,44 +1922,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.51.6"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/DynamicFPS": {
-      "info": {
-        "name": "DynamicFPS",
-        "description": "Reduces frame rate and game volume automatically when Minecraft Bedrock is unfocused, minimized, or idle.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 1,
-      "updated_at": "2026-11-28T13:25:20Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
         ]
@@ -2022,18 +2024,26 @@
         ]
       }
     },
-    "github.com/sh-ayu/HotbarKeyLabels": {
+    "github.com/sh-ayu/DynamicFPS": {
       "info": {
-        "name": "HotbarKeyLabels",
-        "description": "Client-side LeviLamina mod that shows the bound key on each hotbar slot of the Minecraft Bedrock HUD.",
+        "name": "DynamicFPS",
+        "description": "Reduces frame rate and game volume automatically when Minecraft Bedrock is unfocused, minimized, or idle.",
         "tags": [
           "platform:levilamina",
           "type:mod"
         ]
       },
-      "stars": 0,
-      "updated_at": "2026-11-26T13:54:34Z",
+      "stars": 1,
+      "updated_at": "2026-11-28T13:25:20Z",
       "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
         "1.0.1": [
           {
             "label": "client",
@@ -2051,6 +2061,115 @@
           }
         ],
         "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/RadialCommandMod": {
+      "info": {
+        "name": "RadialCommandMod",
+        "description": "Hold/toggle radial command & quick-chat wheel with flick selection, submenus, timed macros, per-server auto presets, and an in-game visual GUI editor for Minecraft Bedrock.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/RadialCommandMod/main/assets/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-11-28T13:25:13Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/AutoFishing": {
+      "info": {
+        "name": "AutoFishing",
+        "description": "Toggleable auto fishing: reels in the moment a fish bites and recasts, with randomized human-like delays.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 1,
+      "updated_at": "2026-11-28T13:25:23Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.4": [
           {
             "label": "client",
             "dependencies": {
@@ -2114,40 +2233,18 @@
         ]
       }
     },
-    "github.com/sh-ayu/SmoothBoot": {
+    "github.com/sh-ayu/Visuality": {
       "info": {
-        "name": "SmoothBoot",
-        "description": "Measures Minecraft Bedrock startup and makes LeviLamina enable many mods faster, without changing other mods.",
+        "name": "Visuality",
+        "description": "Faithful Bedrock port of Visuality (LeviLamina Client): crystal & ore sparkles, shiny armor, mob hit particles, slime blobs, creeper charge sparks, soul particles, and rain water circles.",
         "tags": [
           "platform:levilamina",
           "type:mod"
-        ]
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/Visuality/main/assets/icon.png"
       },
       "stars": 0,
-      "updated_at": "2026-12-12T12:35:02Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/ItemPhysicLite": {
-      "info": {
-        "name": "ItemPhysicLite",
-        "description": "Makes dropped items tumble naturally in mid-air and rest flat on the ground, inspired by CreativeMD's ItemPhysic Lite.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/ItemPhysicLite/main/assets/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-11-28T13:25:19Z",
+      "updated_at": "2026-12-07T04:14:31Z",
       "versions": {
         "1.0.0": [
           {
@@ -2161,95 +2258,7 @@
           {
             "label": "client",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/MiracleForest/Bearing": {
-      "info": {
-        "name": "Bearing",
-        "description": "Rotational power, machines and moving contraptions for Minecraft Bedrock Edition",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "server",
-          "client",
-          "category:technology",
-          "category:game-mechanics",
-          "automation"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-11-14T05:26:41Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/GuiScaleUnlocker": {
-      "info": {
-        "name": "GuiScaleUnlocker",
-        "description": "Unlocks Minecraft Bedrock UI scale below the vanilla 60% minimum with live config reload, ModMenuBE support, and local commands.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 1,
-      "updated_at": "2026-11-28T13:25:08Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/LootBeams": {
-      "info": {
-        "name": "LootBeams",
-        "description": "LeviLamina client mod inspired by Loot Beams: renders rarity-colored rotating light beams above dropped items with close-range fadeout and sneak/look item nametags.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/LootBeams/main/assets/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-11-28T13:25:14Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
             }
           }
         ]
@@ -2289,6 +2298,150 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "2.0.8": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/ItemPhysicLite": {
+      "info": {
+        "name": "ItemPhysicLite",
+        "description": "Makes dropped items tumble naturally in mid-air and rest flat on the ground, inspired by CreativeMD's ItemPhysic Lite.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/ItemPhysicLite/main/assets/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-11-28T13:25:19Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/MiracleForest/Bearing": {
+      "info": {
+        "name": "Bearing",
+        "description": "Rotational power, machines and moving contraptions for Minecraft Bedrock Edition",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "server",
+          "client",
+          "category:technology",
+          "category:game-mechanics",
+          "automation"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-11-14T05:26:41Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/LootBeams": {
+      "info": {
+        "name": "LootBeams",
+        "description": "LeviLamina client mod inspired by Loot Beams: renders rarity-colored rotating light beams above dropped items with close-range fadeout and sneak/look item nametags.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/LootBeams/main/assets/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-11-28T13:25:14Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/SubtleEffects": {
+      "info": {
+        "name": "SubtleEffects",
+        "description": "Small ambient particle details for Minecraft Bedrock (LeviLamina Client): fireflies, campfire embers, lava steam, chicken feathers, Zzz, slime splats and anvil sparks. Inspired by Subtle Effects.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/SubtleEffects/main/assets/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-11-28T13:25:04Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
             }
           }
         ]
@@ -2350,6 +2503,52 @@
         ]
       }
     },
+    "github.com/sh-ayu/HotbarKeyLabels": {
+      "info": {
+        "name": "HotbarKeyLabels",
+        "description": "Client-side LeviLamina mod that shows the bound key on each hotbar slot of the Minecraft Bedrock HUD.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-11-26T13:54:34Z",
+      "versions": {
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
     "github.com/MRUIAW/BedrockBoatHUD": {
       "info": {
         "name": "BoatHUD",
@@ -2382,86 +2581,14 @@
         ]
       }
     },
-    "github.com/sh-ayu/RadialCommandMod": {
-      "info": {
-        "name": "RadialCommandMod",
-        "description": "Hold/toggle radial command & quick-chat wheel with flick selection, submenus, timed macros, per-server auto presets, and an in-game visual GUI editor for Minecraft Bedrock.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/RadialCommandMod/main/assets/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-11-28T13:25:13Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/ch1-k-mc/JustEnoughItems-Bedrock": {
-      "info": {
-        "name": "Just Enough Items for Bedrock",
-        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Items: item list, recipe viewer and bookmarks.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "client",
-          "utility",
-          "recipes"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughItems-Bedrock/main/docs/images/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-11-25T11:24:35Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/sh-ayu/ChatHeads": {
       "info": {
         "name": "ChatHeads",
         "description": "Player heads next to chat messages for Minecraft Bedrock. Renders through JavaChat (recommended companion).",
         "tags": [
           "platform:levilamina",
-          "type:mod"
+          "type:mod",
+          "social"
         ],
         "avatar_url": "https://raw.githubusercontent.com/sh-ayu/ChatHeads/main/assets/icon.png"
       },
@@ -2501,6 +2628,48 @@
           }
         ],
         "1.0.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.5": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.6": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/ch1-k-mc/JustEnoughItems-Bedrock": {
+      "info": {
+        "name": "Just Enough Items for Bedrock",
+        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Items: item list, recipe viewer and bookmarks.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "client",
+          "utility",
+          "recipes"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughItems-Bedrock/main/docs/images/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-11-25T11:24:35Z",
+      "versions": {
+        "0.1.0": [
           {
             "label": "client",
             "dependencies": {
@@ -2550,39 +2719,17 @@
         ]
       }
     },
-    "github.com/amatouhake/LaminaSort": {
+    "github.com/sh-ayu/GuiScaleUnlocker": {
       "info": {
-        "name": "LaminaSort",
-        "description": "Client-side inventory sorting and management mod for Minecraft Bedrock Edition, built on LeviLamina.",
+        "name": "GuiScaleUnlocker",
+        "description": "Unlocks Minecraft Bedrock UI scale below the vanilla 60% minimum with live config reload, ModMenuBE support, and local commands.",
         "tags": [
           "platform:levilamina",
           "type:mod"
         ]
       },
       "stars": 1,
-      "updated_at": "2026-09-21T03:17:13Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/AutoFishing": {
-      "info": {
-        "name": "AutoFishing",
-        "description": "Toggleable auto fishing: reels in the moment a fish bites and recasts, with randomized human-like delays.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 1,
-      "updated_at": "2026-11-28T13:25:23Z",
+      "updated_at": "2026-11-28T13:25:08Z",
       "versions": {
         "1.0.0": [
           {
@@ -2607,12 +2754,26 @@
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
-        ],
-        "1.0.3": [
+        ]
+      }
+    },
+    "github.com/amatouhake/LaminaSort": {
+      "info": {
+        "name": "LaminaSort",
+        "description": "Client-side inventory sorting and management mod for Minecraft Bedrock Edition, built on LeviLamina.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 1,
+      "updated_at": "2026-09-21T03:17:13Z",
+      "versions": {
+        "0.1.0": [
           {
             "label": "client",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
             }
           }
         ]
@@ -2645,23 +2806,8 @@
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
-        ]
-      }
-    },
-    "github.com/sh-ayu/SubtleEffects": {
-      "info": {
-        "name": "SubtleEffects",
-        "description": "Small ambient particle details for Minecraft Bedrock (LeviLamina Client): fireflies, campfire embers, lava steam, chicken feathers, Zzz, slime splats and anvil sparks. Inspired by Subtle Effects.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
         ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/SubtleEffects/main/assets/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-11-28T13:25:04Z",
-      "versions": {
-        "1.0.0": [
+        "1.0.2": [
           {
             "label": "client",
             "dependencies": {
@@ -2722,6 +2868,36 @@
         ]
       }
     },
+    "github.com/sh-ayu/SmoothBoot": {
+      "info": {
+        "name": "SmoothBoot",
+        "description": "Measures Minecraft Bedrock startup and makes LeviLamina enable many mods faster, without changing other mods.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-12-12T12:35:02Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
     "github.com/LordBombardir/MyCompanion": {
       "info": {
         "name": "MyCompanion",
@@ -2739,6 +2915,38 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/LeviCurios": {
+      "info": {
+        "name": "LeviCurios",
+        "description": "Universal accessory slots library (Curios/Trinkets-style) for LeviLamina client and server.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "library"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/LeviCurios/main/assets/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-12-08T15:32:19Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
         ]
@@ -2786,29 +2994,6 @@
         ]
       }
     },
-    "github.com/sh-ayu/JavaUI": {
-      "info": {
-        "name": "JavaUI",
-        "description": "Java-style menus, world creation, HUD, player list and inventory controls for Minecraft Bedrock on Windows.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaUI/main/assets/icon.png"
-      },
-      "stars": 0,
-      "updated_at": "2026-12-12T04:25:43Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/sh-ayu/HitDisplay": {
       "info": {
         "name": "HitDisplay",
@@ -2828,27 +3013,12 @@
               "github.com/LiteLDev/LeviLamina#client": "26.60.10"
             }
           }
-        ]
-      }
-    },
-    "github.com/sh-ayu/Sounds": {
-      "info": {
-        "name": "Sounds",
-        "description": "Adds subtle vanilla-sound feedback for hotbar changes, inventory, drops, chat, typing, and status effects in Minecraft Bedrock.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "client"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-11-28T14:18:13Z",
-      "versions": {
-        "1.0.0": [
+        ],
+        "1.0.1": [
           {
             "label": "client",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+              "github.com/LiteLDev/LeviLamina": ">=26.60.10 <26.61.0"
             }
           }
         ]
@@ -2883,6 +3053,37 @@
           }
         ],
         "1.2.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/Sounds": {
+      "info": {
+        "name": "Sounds",
+        "description": "Adds subtle vanilla-sound feedback for hotbar changes, inventory, drops, chat, typing, and status effects in Minecraft Bedrock.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "client"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-11-28T14:18:13Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
           {
             "label": "client",
             "dependencies": {
@@ -3098,61 +3299,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/LeviCurios": {
-      "info": {
-        "name": "LeviCurios",
-        "description": "Universal accessory slots library (Curios/Trinkets-style) for LeviLamina client and server.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "library"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/LeviCurios/main/assets/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-12-08T15:32:19Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/Visuality": {
-      "info": {
-        "name": "Visuality",
-        "description": "Faithful Bedrock port of Visuality (LeviLamina Client): crystal & ore sparkles, shiny armor, mob hit particles, slime blobs, creeper charge sparks, soul particles, and rain water circles.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/Visuality/main/assets/icon.png"
-      },
-      "stars": 0,
-      "updated_at": "2026-12-07T04:14:31Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
         ]
