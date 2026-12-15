@@ -2868,6 +2868,36 @@
         ]
       }
     },
+    "github.com/sh-ayu/HitDisplay": {
+      "info": {
+        "name": "HitDisplay",
+        "description": "Faithful Bedrock port of the HitDisplay hit marker: damage in hearts below the crosshair for melee and your own arrows, with the original nine animations.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 0,
+      "updated_at": "2026-11-29T16:08:09Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.10"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.10 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
     "github.com/sh-ayu/SmoothBoot": {
       "info": {
         "name": "SmoothBoot",
@@ -2893,28 +2923,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/LordBombardir/MyCompanion": {
-      "info": {
-        "name": "MyCompanion",
-        "description": "A mod that introduces Java-style item components to Bedrock Edition",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 1,
-      "updated_at": "2026-12-02T04:09:01Z",
-      "versions": {
-        "26.51.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
             }
           }
         ]
@@ -2994,36 +3002,6 @@
         ]
       }
     },
-    "github.com/sh-ayu/HitDisplay": {
-      "info": {
-        "name": "HitDisplay",
-        "description": "Faithful Bedrock port of the HitDisplay hit marker: damage in hearts below the crosshair for melee and your own arrows, with the original nine animations.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-11-29T16:08:09Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.10"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.10 <26.61.0"
-            }
-          }
-        ]
-      }
-    },
     "github.com/jasmijasmi/VV-toggle": {
       "info": {
         "name": "Vibrant Toggle",
@@ -3088,6 +3066,28 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/LordBombardir/MyCompanion": {
+      "info": {
+        "name": "MyCompanion",
+        "description": "A mod that introduces Java-style item components to Bedrock Edition",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 1,
+      "updated_at": "2026-12-02T04:09:01Z",
+      "versions": {
+        "26.51.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
             }
           }
         ]
