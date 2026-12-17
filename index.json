@@ -1375,6 +1375,86 @@
         ]
       }
     },
+    "github.com/sh-ayu/JavaChat": {
+      "info": {
+        "name": "JavaChat",
+        "description": "Lightweight Java Edition style chat overlay and minimal input bar for Minecraft Bedrock.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "social"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaChat/main/assets/icon.png"
+      },
+      "stars": 4,
+      "updated_at": "2026-12-15T16:09:22Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.1.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.2.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ],
+        "1.2.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
     "github.com/amatouhake/LaminaPeek": {
       "info": {
         "name": "LaminaPeek",
@@ -1526,78 +1606,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.60.7"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/JavaChat": {
-      "info": {
-        "name": "JavaChat",
-        "description": "Lightweight Java Edition style chat overlay and minimal input bar for Minecraft Bedrock.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "social"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaChat/main/assets/icon.png"
-      },
-      "stars": 3,
-      "updated_at": "2026-11-29T12:26:02Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.1.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
             }
           }
         ]
@@ -1853,37 +1861,6 @@
           {
             "label": "client",
             "dependencies": {}
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/JavaUI": {
-      "info": {
-        "name": "JavaUI",
-        "description": "Java-style menus, world creation, HUD, player list and inventory controls for Minecraft Bedrock on Windows.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaUI/main/assets/icon.png"
-      },
-      "stars": 0,
-      "updated_at": "2026-12-12T04:25:43Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
           }
         ]
       }
@@ -2592,8 +2569,8 @@
         ],
         "avatar_url": "https://raw.githubusercontent.com/sh-ayu/ChatHeads/main/assets/icon.png"
       },
-      "stars": 0,
-      "updated_at": "2026-11-27T03:18:39Z",
+      "stars": 1,
+      "updated_at": "2026-12-15T16:09:34Z",
       "versions": {
         "1.0.0": [
           {
@@ -2928,6 +2905,28 @@
         ]
       }
     },
+    "github.com/LordBombardir/MyCompanion": {
+      "info": {
+        "name": "MyCompanion",
+        "description": "A mod that introduces Java-style item components to Bedrock Edition",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 1,
+      "updated_at": "2026-12-02T04:09:01Z",
+      "versions": {
+        "26.51.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ]
+      }
+    },
     "github.com/sh-ayu/LeviCurios": {
       "info": {
         "name": "LeviCurios",
@@ -3071,23 +3070,40 @@
         ]
       }
     },
-    "github.com/LordBombardir/MyCompanion": {
+    "github.com/sh-ayu/JavaUI": {
       "info": {
-        "name": "MyCompanion",
-        "description": "A mod that introduces Java-style item components to Bedrock Edition",
+        "name": "JavaUI",
+        "description": "Java-style menus, world creation, HUD, player list and inventory controls for Minecraft Bedrock on Windows.",
         "tags": [
           "platform:levilamina",
           "type:mod"
-        ]
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaUI/main/assets/icon.png"
       },
       "stars": 1,
-      "updated_at": "2026-12-02T04:09:01Z",
+      "updated_at": "2026-12-15T16:09:28Z",
       "versions": {
-        "26.51.0": [
+        "1.0.0": [
           {
             "label": "client",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
             }
           }
         ]
