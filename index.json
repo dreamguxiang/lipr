@@ -70,8 +70,8 @@
         ],
         "avatar_url": "https://raw.githubusercontent.com/wo55555/Playback/main/assets/pack_icon.png"
       },
-      "stars": 66,
-      "updated_at": "2026-12-11T22:46:44Z",
+      "stars": 67,
+      "updated_at": "2026-12-20T14:55:57Z",
       "versions": {
         "0.1.0-alpha.1": [
           {
@@ -2224,48 +2224,6 @@
         ]
       }
     },
-    "github.com/ch1-k-mc/InventoryUtils-Bedrock": {
-      "info": {
-        "name": "Inventory Utils",
-        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mods Item Scroller and Inventory Profiles Next, with Crafting Tools (features equivalent to Crafting Tweaks, written independently) and hotbar favorites.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "client",
-          "utility",
-          "inventory"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/InventoryUtils-Bedrock/main/docs/images/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-11-24T04:57:56Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "0.1.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "0.1.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/Eragon327/NeuroDragon": {
       "info": {
         "name": "NeuroDragon",
@@ -2490,7 +2448,7 @@
         "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/Jade-Bedrock/main/docs/images/icon.png"
       },
       "stars": 1,
-      "updated_at": "2026-11-25T11:10:50Z",
+      "updated_at": "2026-12-20T09:13:33Z",
       "versions": {
         "0.1.0": [
           {
@@ -2517,7 +2475,7 @@
         "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughProfessions-Bedrock/main/docs/images/icon.png"
       },
       "stars": 1,
-      "updated_at": "2026-11-27T09:47:45Z",
+      "updated_at": "2026-12-20T09:13:22Z",
       "versions": {
         "0.1.0": [
           {
@@ -2758,7 +2716,7 @@
         "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/Tweakeroo-Bedrock/main/docs/images/icon.png"
       },
       "stars": 1,
-      "updated_at": "2026-11-27T13:34:39Z",
+      "updated_at": "2026-12-20T09:13:12Z",
       "versions": {
         "0.1.0": [
           {
@@ -2791,6 +2749,56 @@
           }
         ],
         "26.60.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/ch1-k-mc/InventoryUtils-Bedrock": {
+      "info": {
+        "name": "Inventory Utils",
+        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mods Item Scroller and Inventory Profiles Next, with Crafting Tools (features equivalent to Crafting Tweaks, written independently) and hotbar favorites.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "client",
+          "utility",
+          "inventory"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/InventoryUtils-Bedrock/main/docs/images/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-12-20T09:12:35Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "0.1.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "0.1.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "0.1.3": [
           {
             "label": "client",
             "dependencies": {
@@ -2878,6 +2886,53 @@
         ]
       }
     },
+    "github.com/sh-ayu/JavaUI": {
+      "info": {
+        "name": "JavaUI",
+        "description": "Java-style menus, world creation, HUD, player list and inventory controls for Minecraft Bedrock on Windows.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaUI/main/assets/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-12-15T16:09:28Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ],
+        "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
     "github.com/sh-ayu/ChatHeads": {
       "info": {
         "name": "ChatHeads",
@@ -2945,32 +3000,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/ch1-k-mc/JustEnoughItems-Bedrock": {
-      "info": {
-        "name": "Just Enough Items for Bedrock",
-        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Items: item list, recipe viewer and bookmarks.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "client",
-          "utility",
-          "recipes"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughItems-Bedrock/main/docs/images/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-11-25T11:24:35Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
         ]
@@ -3129,7 +3158,7 @@
         "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughResources-Bedrock/main/docs/images/icon.png"
       },
       "stars": 1,
-      "updated_at": "2026-11-27T09:47:44Z",
+      "updated_at": "2026-12-20T09:12:55Z",
       "versions": {
         "0.1.0": [
           {
@@ -3225,23 +3254,35 @@
         ]
       }
     },
-    "github.com/LordBombardir/MyCompanion": {
+    "github.com/ch1-k-mc/JustEnoughItems-Bedrock": {
       "info": {
-        "name": "MyCompanion",
-        "description": "A mod that introduces Java-style item components to Bedrock Edition",
+        "name": "Just Enough Items for Bedrock",
+        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Items: item list, recipe viewer and bookmarks.",
         "tags": [
           "platform:levilamina",
-          "type:mod"
-        ]
+          "type:mod",
+          "client",
+          "utility",
+          "recipes"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughItems-Bedrock/main/docs/images/icon.png"
       },
       "stars": 1,
-      "updated_at": "2026-12-02T04:09:01Z",
+      "updated_at": "2026-12-20T09:13:28Z",
       "versions": {
-        "26.51.0": [
+        "0.1.0": [
           {
             "label": "client",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "0.1.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
         ]
@@ -3390,40 +3431,23 @@
         ]
       }
     },
-    "github.com/sh-ayu/JavaUI": {
+    "github.com/LordBombardir/MyCompanion": {
       "info": {
-        "name": "JavaUI",
-        "description": "Java-style menus, world creation, HUD, player list and inventory controls for Minecraft Bedrock on Windows.",
+        "name": "MyCompanion",
+        "description": "A mod that introduces Java-style item components to Bedrock Edition",
         "tags": [
           "platform:levilamina",
           "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaUI/main/assets/icon.png"
+        ]
       },
       "stars": 1,
-      "updated_at": "2026-12-15T16:09:28Z",
+      "updated_at": "2026-12-02T04:09:01Z",
       "versions": {
-        "1.0.0": [
+        "26.51.0": [
           {
             "label": "client",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
             }
           }
         ]
