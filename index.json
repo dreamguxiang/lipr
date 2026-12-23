@@ -3673,7 +3673,8 @@
           "type:mod",
           "minecraft-bedrock",
           "piston",
-          "redstone"
+          "redstone",
+          "utility"
         ],
         "avatar_url": "https://raw.githubusercontent.com/wo55555/OptiPiston/main/assets/icon.png"
       },
@@ -4087,6 +4088,44 @@
           }
         ],
         "0.5.0": [
+          {
+            "label": "client_mc26_10",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          },
+          {
+            "label": "client_mc26_20",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
+            }
+          },
+          {
+            "label": "client_mc26_30",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.32.*"
+            }
+          },
+          {
+            "label": "client_mc26_40",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
+            }
+          },
+          {
+            "label": "client_mc26_50",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          },
+          {
+            "label": "client_mc26_60",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "0.5.1": [
           {
             "label": "client_mc26_10",
             "dependencies": {
