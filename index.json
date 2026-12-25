@@ -565,6 +565,14 @@
               "github.com/LiteLDev/LeviLamina#client": "26.51.*"
             }
           }
+        ],
+        "1.18.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
         ]
       }
     },
@@ -2605,33 +2613,6 @@
         ]
       }
     },
-    "github.com/MiracleForest/Bearing": {
-      "info": {
-        "name": "Bearing",
-        "description": "Rotational power, machines and moving contraptions for Minecraft Bedrock Edition",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "server",
-          "client",
-          "category:technology",
-          "category:game-mechanics",
-          "automation"
-        ]
-      },
-      "stars": 0,
-      "updated_at": "2026-11-14T05:26:41Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/sh-ayu/LootBeams": {
       "info": {
         "name": "LootBeams",
@@ -3254,40 +3235,6 @@
         ]
       }
     },
-    "github.com/ch1-k-mc/JustEnoughItems-Bedrock": {
-      "info": {
-        "name": "Just Enough Items for Bedrock",
-        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Items: item list, recipe viewer and bookmarks.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "client",
-          "utility",
-          "recipes"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughItems-Bedrock/main/docs/images/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-12-20T09:13:28Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "0.1.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/sh-ayu/LeviCurios": {
       "info": {
         "name": "LeviCurios",
@@ -3391,6 +3338,40 @@
           }
         ],
         "1.2.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/ch1-k-mc/JustEnoughItems-Bedrock": {
+      "info": {
+        "name": "Just Enough Items for Bedrock",
+        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Items: item list, recipe viewer and bookmarks.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "client",
+          "utility",
+          "recipes"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughItems-Bedrock/main/docs/images/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-12-20T09:13:28Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "0.1.1": [
           {
             "label": "client",
             "dependencies": {
