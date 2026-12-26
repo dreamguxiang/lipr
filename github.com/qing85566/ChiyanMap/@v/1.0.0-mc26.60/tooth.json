@@ -1,16 +1,17 @@
 {
   "format_version": 3,
   "format_uuid": "289f771f-2c9a-4d73-9f3f-8492495a924d",
-  "tooth": "github.com/PuceLi/NoteBot",
-  "version": "1.2.2",
+  "tooth": "github.com/qing85566/ChiyanMap",
+  "version": "1.0.0-mc26.60",
   "info": {
-    "name": "NoteBot",
-    "description": "A client-side feature that automatically plays songs by tuning and hitting nearby Note Blocks based on loaded NBS (Noteblock Studio) files",
+    "name": "ChiyanMap",
+    "description": "A map mod for Minecraft Bedrock Edition",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "utility"
     ],
-    "avatar_url": ""
+    "avatar_url": "https://raw.githubusercontent.com/qing85566/ChiyanMap/main/assets/logo.png"
   },
   "variants": [
     {

@@ -55,6 +55,46 @@
         ]
       }
     },
+    "github.com/copper-lamp/Dear-OreUI": {
+      "info": {
+        "name": "DearOreUI",
+        "description": "Runtime UI framework for Minecraft Bedrock — extend OreUI (Coherent Gameface) at runtime from LeviLamina client mods. Read, transform, and inject UI declaratively.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "library"
+        ],
+        "avatar_url": ""
+      },
+      "stars": 16,
+      "updated_at": "2026-11-15T16:08:11Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          }
+        ],
+        "0.1.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          }
+        ],
+        "0.1.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          }
+        ]
+      }
+    },
     "github.com/wo55555/Playback": {
       "info": {
         "name": "Playback",
@@ -464,44 +504,36 @@
               "github.com/LiteLDev/LeviLamina#client": ">=26.60.10 <26.61.0"
             }
           }
-        ]
-      }
-    },
-    "github.com/copper-lamp/Dear-OreUI": {
-      "info": {
-        "name": "DearOreUI",
-        "description": "Runtime UI framework for Minecraft Bedrock — extend OreUI (Coherent Gameface) at runtime from LeviLamina client mods. Read, transform, and inject UI declaratively.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "library"
         ],
-        "avatar_url": ""
-      },
-      "stars": 16,
-      "updated_at": "2026-11-15T16:08:11Z",
-      "versions": {
-        "0.1.0": [
+        "0.5.0": [
           {
-            "label": "client",
+            "label": "client_mc26_10",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.10.*"
             }
-          }
-        ],
-        "0.1.1": [
+          },
           {
-            "label": "client",
+            "label": "client_mc26_20",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
             }
-          }
-        ],
-        "0.1.2": [
+          },
           {
-            "label": "client",
+            "label": "client_mc26_40",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.41.0"
+            }
+          },
+          {
+            "label": "client_mc26_50",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          },
+          {
+            "label": "client_mc26_60",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.60.12 <26.61.0"
             }
           }
         ]
@@ -807,86 +839,6 @@
         ]
       }
     },
-    "github.com/PuceLi/NoteBot": {
-      "info": {
-        "name": "NoteBot",
-        "description": "A client-side feature that automatically plays songs by tuning and hitting nearby Note Blocks based on loaded NBS (Note Block Studio) files",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "utility"
-        ],
-        "avatar_url": ""
-      },
-      "stars": 7,
-      "updated_at": "2026-12-06T12:25:13Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "1.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.2.4": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
     "github.com/dreamguxiang/DynamicLights": {
       "info": {
         "name": "DynamicLights",
@@ -934,6 +886,69 @@
         ]
       }
     },
+    "github.com/FeixiangTMC/Stipuleroo": {
+      "info": {
+        "name": "Stipuleroo",
+        "description": "Minecraft 基岩版客户端多功能辅助模组",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "type:client"
+        ]
+      },
+      "stars": 6,
+      "updated_at": "2026-10-07T18:27:21Z",
+      "versions": {
+        "0.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "1.8.*"
+            }
+          }
+        ],
+        "0.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          }
+        ],
+        "0.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
+            }
+          }
+        ],
+        "0.0.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
+            }
+          }
+        ],
+        "0.0.5": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
+            }
+          }
+        ],
+        "0.0.6": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+            }
+          }
+        ]
+      }
+    },
     "github.com/qing85566/ChiyanMap": {
       "info": {
         "name": "ChiyanMap",
@@ -943,7 +958,7 @@
           "type:mod",
           "utility"
         ],
-        "avatar_url": "https://avatars.githubusercontent.com/u/41941729"
+        "avatar_url": "https://raw.githubusercontent.com/qing85566/ChiyanMap/main/assets/logo.png"
       },
       "stars": 6,
       "updated_at": "2026-11-10T11:40:13Z",
@@ -1283,67 +1298,12 @@
               "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
-        ]
-      }
-    },
-    "github.com/FeixiangTMC/Stipuleroo": {
-      "info": {
-        "name": "Stipuleroo",
-        "description": "Minecraft 基岩版客户端多功能辅助模组",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "type:client"
-        ]
-      },
-      "stars": 6,
-      "updated_at": "2026-10-07T18:27:21Z",
-      "versions": {
-        "0.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "1.8.*"
-            }
-          }
         ],
-        "0.0.2": [
+        "1.0.0-mc26.60": [
           {
             "label": "client",
             "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.0.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.0.4": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
-            }
-          }
-        ],
-        "0.0.5": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.40.*"
-            }
-          }
-        ],
-        "0.0.6": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
             }
           }
         ]
@@ -1395,8 +1355,8 @@
         ],
         "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaChat/main/assets/icon.png"
       },
-      "stars": 4,
-      "updated_at": "2026-12-15T16:09:22Z",
+      "stars": 14,
+      "updated_at": "2026-12-26T22:28:06Z",
       "versions": {
         "1.0.0": [
           {
@@ -1692,6 +1652,77 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina": "26.60.14"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/RadialCommandMod": {
+      "info": {
+        "name": "RadialCommandMod",
+        "description": "Hold/toggle radial command & quick-chat wheel with flick selection, submenus, timed macros, per-server auto presets, and an in-game visual GUI editor for Minecraft Bedrock on Windows and Android.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/RadialCommandMod/main/assets/icon.png"
+      },
+      "stars": 2,
+      "updated_at": "2026-12-26T17:07:08Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.5": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ],
+        "1.0.6": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
             }
           }
         ]
@@ -2324,61 +2355,6 @@
           }
         ],
         "1.0.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/RadialCommandMod": {
-      "info": {
-        "name": "RadialCommandMod",
-        "description": "Hold/toggle radial command & quick-chat wheel with flick selection, submenus, timed macros, per-server auto presets, and an in-game visual GUI editor for Minecraft Bedrock.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/RadialCommandMod/main/assets/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-11-28T13:25:13Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.4": [
           {
             "label": "client",
             "dependencies": {
@@ -3235,6 +3211,40 @@
         ]
       }
     },
+    "github.com/ch1-k-mc/JustEnoughItems-Bedrock": {
+      "info": {
+        "name": "Just Enough Items for Bedrock",
+        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Items: item list, recipe viewer and bookmarks.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "client",
+          "utility",
+          "recipes"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughItems-Bedrock/main/docs/images/icon.png"
+      },
+      "stars": 1,
+      "updated_at": "2026-12-20T09:13:28Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "0.1.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
     "github.com/sh-ayu/LeviCurios": {
       "info": {
         "name": "LeviCurios",
@@ -3338,40 +3348,6 @@
           }
         ],
         "1.2.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/ch1-k-mc/JustEnoughItems-Bedrock": {
-      "info": {
-        "name": "Just Enough Items for Bedrock",
-        "description": "An unofficial Bedrock Edition (LeviLamina) port of the Java Edition mod Just Enough Items: item list, recipe viewer and bookmarks.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "client",
-          "utility",
-          "recipes"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/ch1-k-mc/JustEnoughItems-Bedrock/main/docs/images/icon.png"
-      },
-      "stars": 1,
-      "updated_at": "2026-12-20T09:13:28Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "0.1.1": [
           {
             "label": "client",
             "dependencies": {
