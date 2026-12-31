@@ -14,8 +14,8 @@
         ],
         "avatar_url": ""
       },
-      "stars": 116,
-      "updated_at": "2026-12-02T12:31:28Z",
+      "stars": 115,
+      "updated_at": "2026-12-30T11:06:35Z",
       "versions": {
         "3.9.1": [
           {
@@ -66,8 +66,8 @@
         ],
         "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaChat/main/assets/icon.png"
       },
-      "stars": 20,
-      "updated_at": "2026-12-27T14:21:10Z",
+      "stars": 18,
+      "updated_at": "2026-12-29T06:21:41Z",
       "versions": {
         "1.0.0": [
           {
@@ -178,450 +178,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/wo55555/Playback": {
-      "info": {
-        "name": "Playback",
-        "description": "Open-source Minecraft Bedrock replay mod with recording, cinematic camera keyframes, and experimental video export.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "minecraft-bedrock",
-          "replay",
-          "recording",
-          "camera-editor",
-          "video-export"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/wo55555/Playback/main/assets/pack_icon.png"
-      },
-      "stars": 67,
-      "updated_at": "2026-12-20T14:55:57Z",
-      "versions": {
-        "0.1.0-alpha.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.1.0-alpha.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.1.1-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.1.1-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.1.2-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.1.2-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.2.0-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.2.1-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.2.1-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.3.0-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.3.0-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.3.1-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.3.1-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.3.1-mc26.40": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
-            }
-          }
-        ],
-        "0.3.1-mc26.50": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.3.2-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.3.2-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.3.2-mc26.40": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
-            }
-          }
-        ],
-        "0.3.2-mc26.50": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.3.3-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.3.3-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.3.3-mc26.40": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
-            }
-          }
-        ],
-        "0.3.3-mc26.50": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.3.3-mc26.60": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "0.4.0-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.4.0-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.4.0-mc26.40": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
-            }
-          }
-        ],
-        "0.4.0-mc26.50": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.4.0-mc26.60": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "0.4.1-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.4.1-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.4.1-mc26.40": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
-            }
-          }
-        ],
-        "0.4.1-mc26.50": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.4.1-mc26.60": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "0.4.2-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.4.2-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.4.2-mc26.40": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
-            }
-          }
-        ],
-        "0.4.2-mc26.50": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.4.2-mc26.60": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "0.4.3-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.4.3-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.4.3-mc26.40": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
-            }
-          }
-        ],
-        "0.4.3-mc26.50": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.4.3-mc26.60": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.60.10 <26.61.0"
-            }
-          }
-        ],
-        "0.4.4-mc26.10": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          }
-        ],
-        "0.4.4-mc26.20": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          }
-        ],
-        "0.4.4-mc26.40": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.50.0"
-            }
-          }
-        ],
-        "0.4.4-mc26.50": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          }
-        ],
-        "0.4.4-mc26.60": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.60.10 <26.61.0"
-            }
-          }
-        ],
-        "0.5.0": [
-          {
-            "label": "client_mc26_10",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.10.*"
-            }
-          },
-          {
-            "label": "client_mc26_20",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.20.*"
-            }
-          },
-          {
-            "label": "client_mc26_40",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.40.5 <26.41.0"
-            }
-          },
-          {
-            "label": "client_mc26_50",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.*"
-            }
-          },
-          {
-            "label": "client_mc26_60",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.60.12 <26.61.0"
             }
           }
         ]
@@ -1999,6 +1555,31 @@
         ]
       }
     },
+    "github.com/theaddonn/Distant-Horizons-Bedrock": {
+      "info": {
+        "name": "Distant Horizons",
+        "description": "Level-of-detail rendering for far-away terrain in Minecraft Bedrock, ported from the Distant Horizons Java mod.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "platform:client",
+          "platform:server"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/theaddonn/Distant-Horizons-Bedrock/refs/heads/main/resources/pack_icon.png"
+      },
+      "stars": 4,
+      "updated_at": "2026-12-27T12:10:11Z",
+      "versions": {
+        "0.1.0-beta.1-mc26.51": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.6"
+            }
+          }
+        ]
+      }
+    },
     "github.com/sh-ayu/Visuality": {
       "info": {
         "name": "Visuality",
@@ -2072,312 +1653,6 @@
             "label": "client",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/HotbarKeyLabels": {
-      "info": {
-        "name": "HotbarKeyLabels",
-        "description": "Client-side LeviLamina mod that shows the bound key on each hotbar slot of the Minecraft Bedrock HUD.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 2,
-      "updated_at": "2026-12-27T13:08:13Z",
-      "versions": {
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.4": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/JavaUI": {
-      "info": {
-        "name": "JavaUI",
-        "description": "Java-style menus, world creation, HUD, player list and inventory controls for Minecraft Bedrock on Windows.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaUI/main/assets/icon.png"
-      },
-      "stars": 2,
-      "updated_at": "2026-12-27T10:27:33Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
-          }
-        ],
-        "1.0.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/ChatHeads": {
-      "info": {
-        "name": "ChatHeads",
-        "description": "Player heads next to chat messages for Minecraft Bedrock. Renders through JavaChat (recommended companion).",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "social"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/ChatHeads/main/assets/icon.png"
-      },
-      "stars": 2,
-      "updated_at": "2026-12-27T10:28:15Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.3": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.4": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.5": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.6": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/sh-ayu/Sounds": {
-      "info": {
-        "name": "Sounds",
-        "description": "Adds subtle vanilla-sound feedback for hotbar changes, inventory, drops, chat, typing, and status effects in Minecraft Bedrock.",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "client"
-        ]
-      },
-      "stars": 2,
-      "updated_at": "2026-12-27T13:08:10Z",
-      "versions": {
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ],
-        "1.0.1": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/LordBombardir/LLStructureLoader": {
-      "info": {
-        "name": "StructureLoader",
-        "description": "A mod that can help load MCBE structures",
-        "tags": [
-          "platform:levilamina",
-          "type:mod"
-        ]
-      },
-      "stars": 4,
-      "updated_at": "2026-05-09T10:43:37Z",
-      "versions": {
-        "1.1.2": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=1.9.*",
-              "github.com/LordBombardir/LLPlaceholderApi#client": ">=1.0.2"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/ShangguanXi/FarmersDelight-ll-release": {
-      "info": {
-        "name": "FarmersDelight",
-        "description": "Farmer's Delight for Minecraft Bedrock, as a native LeviLamina mod",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "food"
-        ]
-      },
-      "stars": 3,
-      "updated_at": "2026-11-05T09:35:37Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.5"
-            }
-          }
-        ],
-        "0.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.51.5"
-            }
-          }
-        ],
-        "0.3.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0"
-            }
-          }
-        ]
-      }
-    },
-    "github.com/ShangguanXi/Advancements-ll-release": {
-      "info": {
-        "name": "Advancements",
-        "description": "Java Edition advancements for Minecraft Bedrock, as a native LeviLamina mod",
-        "tags": [
-          "platform:levilamina",
-          "type:mod",
-          "game-mechanics"
-        ],
-        "avatar_url": "https://raw.githubusercontent.com/ShangguanXi/Advancements-ll-release/HEAD/icon.jpg"
-      },
-      "stars": 3,
-      "updated_at": "2026-12-04T09:54:50Z",
-      "versions": {
-        "0.1.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": "26.51.7"
-            }
-          }
-        ],
-        "0.2.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.51.7"
-            }
-          }
-        ],
-        "0.3.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0 <26.70.0"
-            }
-          }
-        ],
-        "1.0.0": [
-          {
-            "label": "client",
-            "dependencies": {
-              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0 <26.70.0"
             }
           }
         ]
@@ -2689,6 +1964,328 @@
             "label": "client_26_20",
             "dependencies": {
               "github.com/LiteLDev/LeviLamina#client": "26.20.7"
+            }
+          }
+        ],
+        "0.4.24-rc.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.6"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/HotbarKeyLabels": {
+      "info": {
+        "name": "HotbarKeyLabels",
+        "description": "Client-side LeviLamina mod that shows the bound key on each hotbar slot of the Minecraft Bedrock HUD.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 2,
+      "updated_at": "2026-12-27T13:08:13Z",
+      "versions": {
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/ChatHeads": {
+      "info": {
+        "name": "ChatHeads",
+        "description": "Player heads next to chat messages for Minecraft Bedrock. Renders through JavaChat (recommended companion).",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "social"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/ChatHeads/main/assets/icon.png"
+      },
+      "stars": 2,
+      "updated_at": "2026-12-27T10:28:15Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.4": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.5": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.6": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/JavaUI": {
+      "info": {
+        "name": "JavaUI",
+        "description": "Java-style menus, world creation, HUD, player list and inventory controls for Minecraft Bedrock on Windows.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/sh-ayu/JavaUI/main/assets/icon.png"
+      },
+      "stars": 2,
+      "updated_at": "2026-12-27T10:27:33Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ],
+        "1.0.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ],
+        "1.0.3": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ],
+        "1.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina": ">=26.60.8 <26.61.0"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/sh-ayu/Sounds": {
+      "info": {
+        "name": "Sounds",
+        "description": "Adds subtle vanilla-sound feedback for hotbar changes, inventory, drops, chat, typing, and status effects in Minecraft Bedrock.",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "client"
+        ]
+      },
+      "stars": 2,
+      "updated_at": "2026-12-27T13:08:10Z",
+      "versions": {
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ],
+        "1.0.1": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.60.*"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/LordBombardir/LLStructureLoader": {
+      "info": {
+        "name": "StructureLoader",
+        "description": "A mod that can help load MCBE structures",
+        "tags": [
+          "platform:levilamina",
+          "type:mod"
+        ]
+      },
+      "stars": 4,
+      "updated_at": "2026-05-09T10:43:37Z",
+      "versions": {
+        "1.1.2": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=1.9.*",
+              "github.com/LordBombardir/LLPlaceholderApi#client": ">=1.0.2"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/ShangguanXi/FarmersDelight-ll-release": {
+      "info": {
+        "name": "FarmersDelight",
+        "description": "Farmer's Delight for Minecraft Bedrock, as a native LeviLamina mod",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "food"
+        ]
+      },
+      "stars": 3,
+      "updated_at": "2026-11-05T09:35:37Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.5"
+            }
+          }
+        ],
+        "0.2.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.51.5"
+            }
+          }
+        ],
+        "0.3.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0"
+            }
+          }
+        ]
+      }
+    },
+    "github.com/ShangguanXi/Advancements-ll-release": {
+      "info": {
+        "name": "Advancements",
+        "description": "Java Edition advancements for Minecraft Bedrock, as a native LeviLamina mod",
+        "tags": [
+          "platform:levilamina",
+          "type:mod",
+          "game-mechanics"
+        ],
+        "avatar_url": "https://raw.githubusercontent.com/ShangguanXi/Advancements-ll-release/HEAD/icon.jpg"
+      },
+      "stars": 3,
+      "updated_at": "2026-12-04T09:54:50Z",
+      "versions": {
+        "0.1.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": "26.51.7"
+            }
+          }
+        ],
+        "0.2.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.51.7"
+            }
+          }
+        ],
+        "0.3.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0 <26.70.0"
+            }
+          }
+        ],
+        "1.0.0": [
+          {
+            "label": "client",
+            "dependencies": {
+              "github.com/LiteLDev/LeviLamina#client": ">=26.60.0 <26.70.0"
             }
           }
         ]
@@ -3643,8 +3240,8 @@
         ],
         "avatar_url": "https://raw.githubusercontent.com/wo55555/OptiPiston/main/assets/icon.png"
       },
-      "stars": 4,
-      "updated_at": "2026-12-13T01:01:29Z",
+      "stars": 6,
+      "updated_at": "2026-12-30T09:53:04Z",
       "versions": {
         "0.1.0-mc26.10": [
           {
